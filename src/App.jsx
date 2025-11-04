@@ -31,9 +31,9 @@ function App() {
           count is {count}
         </button>
 
-        {/* ✅ Nouveau bouton ici */}
+        {/*  Nouveau bouton ici */}
         <button onClick={changeBackground} style={{ marginLeft: '10px' }}>
-          Changer le fond 🎨
+          Changer le fond 
         </button>
 
         <p>
